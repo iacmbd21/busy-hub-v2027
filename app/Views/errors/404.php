@@ -1,0 +1,1 @@
+<div class="container py-5 text-center"><div class="display-1 fw-bold text-primary">404</div><h2>Page not found</h2><p class="text-secondary">The page you requested could not be found.</p><a class="btn btn-primary" href="<?= e(url('/')) ?>">Back to Home</a></div>

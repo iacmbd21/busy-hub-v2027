@@ -1,0 +1,7 @@
+Location data adapted from the GeoNames Gazetteer: https://www.geonames.org/
+Source files: countryInfo.txt, admin1CodesASCII.txt, admin2Codes.txt, and cities5000.zip.
+GeoNames data is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+The source data is provided as-is and may be incomplete or out of date. The checkout
+form includes manual entries for locations not present in the bundled selection data.
